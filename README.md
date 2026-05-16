@@ -2,8 +2,8 @@
 
 ![App Preview Placeholder](placeholder.png)
 
-**Live URL**: [Replace with Railway App URL]  
-**GitHub Repo**: [Replace with GitHub Repo URL]
+**Live URL**: https://team-task-manager-production-a67f.up.railway.app/  
+
 
 ## Project Overview
 The **Team Task Manager** is a full-stack, role-based project management application designed for teams. It allows users to securely sign up, create projects, invite members, and assign tasks. It features a robust permission system where Project Admins have full control, and Members are restricted to viewing and updating their assigned tasks.

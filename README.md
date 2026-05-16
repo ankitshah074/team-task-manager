@@ -124,26 +124,3 @@ When you run Prisma migrations locally, the seed script (`server/prisma/seed.js`
 
 ---
 
-## Demo Video Script (2-5 Minutes)
-
-**0:00 - 0:30 | Introduction & Tech Stack**
-- *"Hi, my name is [Your Name] and this is my full-stack Team Task Manager. It was built using a React, Vite, and Tailwind frontend, alongside a Node.js, Express, and PostgreSQL backend managed with Prisma."*
-- *"The goal of the app is to allow teams to securely collaborate on projects with strict role-based access."*
-
-**0:30 - 1:15 | Authentication & User Experience**
-- *"Let's start by logging in. I've seeded the database, so I'll log in as the Admin user. Authentication is handled securely using JWTs stored in localStorage, and passwords are hashed using bcrypt."*
-- *"Once logged in, the React Router protects all routes. Here we see the Projects dashboard where users can view existing workspaces or create new ones instantly."*
-
-**1:15 - 2:30 | Project Details & Admin Privileges**
-- *"Clicking into the Alpha Project, we see a clean, modern UI built with Tailwind. Because I am logged in as an `ADMIN`, I have full privileges."*
-- *"I can see the 'New Task' and 'Add Member' buttons. Let me quickly create a new task, assign a due date, and assign it to my team member."*
-- *"I can also view the members list and instantly remove a member if they leave the project. Let's look at the Dashboard tab, which aggregates data dynamically showing total tasks, tasks per user, and overdue calculations."*
-
-**2:30 - 3:30 | Role-Based Restrictions (Member View)**
-- *"Now, I'll log out and sign back in as the Member user."*
-- *"Notice the UI immediately adapts. I no longer have access to the 'New Task' button, and the members list is read-only."*
-- *"More importantly, the backend strictly filters my data. I only see tasks explicitly assigned to me. If I try to edit this task, I cannot change the title or the assignee—I am only authorized to update the status to 'In Progress' or 'Done'. Everything is secured at the database query level to prevent data leaks."*
-
-**3:30 - 4:00 | Code Highlight & Conclusion**
-- *"A quick look at the code: My favorite part to implement was the Express routing middleware and Prisma schema linking the junction table `ProjectMember` to strictly enforce these roles."*
-- *"The app is fully deployed on Railway utilizing a monorepo setup where Express statically serves the Vite production build. Thank you!"*

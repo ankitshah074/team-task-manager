@@ -6,7 +6,7 @@
     "dev:server": "cd server && npm run dev",
     "dev:client": "cd client && npm run dev",
     "install:all": "cd server && npm install && cd ../client && npm install",
-    "build": "cd client && npm install && npm run build && cd ../server && npm install && npx prisma generate && npx prisma migrate deploy",
-    "start": "NODE_ENV=production node server/index.js"
+    "build": "cd client && npm install && npm run build && cd ../server && npm install && node ./node_modules/.bin/prisma generate",
+    "start": "cd server && node ./node_modules/.bin/prisma db push && NODE_ENV=production node index.js"
   }
 }
